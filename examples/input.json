@@ -1,0 +1,29 @@
+{
+  "messages": [
+    {
+      "role": "system"
+    },
+    {
+      "role": "user"
+    },
+    {
+      "role": "assistant",
+      "calls": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "role": "tool",
+      "call_id": "b"
+    },
+    {
+      "role": "tool",
+      "call_id": "a"
+    },
+    {
+      "role": "assistant",
+      "calls": []
+    }
+  ]
+}

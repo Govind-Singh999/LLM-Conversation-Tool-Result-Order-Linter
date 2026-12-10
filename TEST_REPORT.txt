@@ -1,0 +1,16 @@
+Python 3.13.5 | Local regression execution
+test_cli_bad_json (test_main.Tests.test_cli_bad_json) ... ok
+test_cli_demo (test_main.Tests.test_cli_demo) ... ok
+test_duplicate (test_main.Tests.test_duplicate) ... ok
+test_early_turn (test_main.Tests.test_early_turn) ... ok
+test_late_system (test_main.Tests.test_late_system) ... ok
+test_next (test_main.Tests.test_next) ... ok
+test_orphan (test_main.Tests.test_orphan) ... ok
+test_pending (test_main.Tests.test_pending) ... ok
+test_reused (test_main.Tests.test_reused) ... ok
+test_valid (test_main.Tests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.473s
+
+OK
